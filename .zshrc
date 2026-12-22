@@ -232,7 +232,7 @@ export PATH="$PATH:$HOME/.local/bin"
 # Browserbase API
 [[ -f "$HOME/.openclaw/secrets/browserbase.env" ]] && source "$HOME/.openclaw/secrets/browserbase.env"
 
-command -v atuin &>/dev/null && eval "$(atuin ai init zsh)"
+command -v atuin-ai &>/dev/null && eval "$(atuin-ai init zsh)"
 
 cockpit() {
   local session="${PWD##*/}"

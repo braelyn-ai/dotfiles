@@ -4,3 +4,4 @@
 .config/mob/gems.json
 .config/mob/xp.json
 .config/mob/pets.json
+.config/atuin/ai.toml
